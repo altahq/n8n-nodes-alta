@@ -1,0 +1,11 @@
+{
+	"node": "@altahq/n8n-nodes-alta.altaTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Sales", "Marketing & Content"],
+	"alias": ["outreach", "prospecting", "campaign", "reply", "go-to-market", "leads"],
+	"resources": {
+		"primaryDocumentation": [{ "url": "https://github.com/altahq/n8n-nodes-alta#readme" }],
+		"credentialDocumentation": [{ "url": "https://github.com/altahq/n8n-nodes-alta#credentials" }]
+	}
+}
